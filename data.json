@@ -638,7 +638,7 @@
       "skill_stat": "Pursuit"
     },
     {
-      "name": "Type 42: Solema Phalanx",
+      "name": "Type 42: Solemn Phalanx",
       "type": "Arts Unit",
       "rarity": 6,
       "attr_stat": "Intellect",
@@ -850,6 +850,50 @@
         "Medicant",
         "Fracture",
         "Detonate",
+        "Efficacy"
+      ]
+    },
+    "Yinglung Pass": {
+      "secondary": [
+        "Attack Boost",
+        "Physical DMG Boost",
+        "Electric DMG Boost",
+        "Cryo DMG Boost",
+        "Nature DMG Boost",
+        "Critical Rate Boost",
+        "Arts Intensity Boost",
+        "Arts DMG Boost"
+      ],
+      "skill": [
+        "Suppression",
+        "Pursuit",
+        "Combative",
+        "Brutality",
+        "Infliction",
+        "Detonate",
+        "Flow",
+        "Efficacy"
+      ]
+    },
+    "North Wuling EZ": {
+      "secondary": [
+        "HP Boost",
+        "Physical DMG Boost",
+        "Heat DMG Boost",
+        "Nature DMG Boost",
+        "Critical Rate Boost",
+        "Arts Intensity Boost",
+        "Arts DMG Boost",
+        "Treatment Efficiency Boost"
+      ],
+      "skill": [
+        "Assault",
+        "Suppression",
+        "Pursuit",
+        "Crusher",
+        "Inspiring",
+        "Infliction",
+        "Medicant",
         "Efficacy"
       ]
     }
