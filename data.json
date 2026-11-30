@@ -438,7 +438,7 @@
       "skill_stat": "Suppression"
     },
     {
-      "name": "Contingent Measure",
+      "name": "Prominent Edge",
       "type": "Sword",
       "rarity": 4,
       "attr_stat": "Agility",
@@ -708,6 +708,30 @@
       "attr_stat": "Intellect",
       "sec_stat": "Nature DMG Boost",
       "skill_stat": "Efficacy"
+    },
+    {
+      "name": "Raid Comet",
+      "type": "Polearm",
+      "rarity": 6,
+      "attr_stat": "Strength",
+      "sec_stat": "Ultimate Gain Efficiency Boost",
+      "skill_stat": "Detonate"
+    },
+    {
+      "name": "Sweet Deal",
+      "type": "Polearm",
+      "rarity": 6,
+      "attr_stat": "Strength",
+      "sec_stat": "Nature DMG Boost",
+      "skill_stat": "Flow"
+    },
+    {
+      "name": "Star of Tomorrow",
+      "type": "Handcannon",
+      "rarity": 5,
+      "attr_stat": "Strength",
+      "sec_stat": "Ultimate Gain Efficiency Boost",
+      "skill_stat": "Assault"
     }
   ],
   "alluvium": {
@@ -994,6 +1018,28 @@
         "Fracture",
         "Detonate",
         "Flow",
+        "Efficacy"
+      ]
+    },
+    "Old Dam": {
+      "secondary": [
+        "HP Boost",
+        "Heat DMG Boost",
+        "Electric DMG Boost",
+        "Cryo DMG Boost",
+        "Nature DMG Boost",
+        "Critical Rate Boost",
+        "Ultimate Gain Efficiency Boost",
+        "Arts DMG Boost"
+      ],
+      "skill": [
+        "Assault",
+        "Pursuit",
+        "Inspiring",
+        "Brutality",
+        "Medicant",
+        "Fracture",
+        "Twilight",
         "Efficacy"
       ]
     }
